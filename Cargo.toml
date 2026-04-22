@@ -1,0 +1,13 @@
+[package]
+name = "plot_dec_rust"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+bytemuck = { version = "1", features = ["derive"] }
+eframe = { version = "0.31", features = ["wgpu"] }
+pollster = "0.4"
+rand = "0.8"
+rayon = "1.10"
+wgpu = "24"
